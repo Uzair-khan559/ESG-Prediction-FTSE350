@@ -1,0 +1,4 @@
+,Best hyperparameters
+Decision Tree,"{'max_depth': 3, 'min_samples_leaf': 40}"
+Random Forest,"{'max_depth': 6, 'max_features': 0.5, 'min_samples_leaf': 10, 'n_estimators': 300}"
+Gradient Boosting,"{'learning_rate': 0.03, 'max_depth': 2, 'n_estimators': 200, 'subsample': 0.8}"

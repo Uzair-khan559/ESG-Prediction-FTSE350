@@ -1,0 +1,10 @@
+,Value
+Final firm-years,1175
+Companies,186
+Years,2019-2025
+OLS R2,0.436
+OLS adj. R2,0.427
+Best ML model (test RMSE),Multiple Linear Regression
+Best test R2,0.383
+Best test RMSE,12.327
+scikit-learn version,1.7.2

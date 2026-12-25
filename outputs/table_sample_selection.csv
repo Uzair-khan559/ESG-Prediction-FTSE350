@@ -1,0 +1,5 @@
+Step,Firm-years,Companies
+ESG scores matched to ORBIS accounts,2211,332
+Keep fiscal years 2019-2025,1977,332
+Exclude financial and real estate firms,1185,186
+Remove rows with a missing model variable,1175,186
